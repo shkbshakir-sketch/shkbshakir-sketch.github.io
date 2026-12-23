@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shkbshakir-sketch.github.io/sitemap.xml
+Sitemap: https://shkbshakir-sketch.github.io/pdf-tools-online/sitemap.xml
+Sitemap: https://shkbshakir-sketch.github.io/ssc-hsc-university-admission-preparation/sitemap.xml
